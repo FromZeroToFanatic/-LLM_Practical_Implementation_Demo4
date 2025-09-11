@@ -2,7 +2,7 @@
 
 ## 学习资料
 
-### 【原理】LangChain 工具学习
+### 【原理】LangChain 工具学习（✅ ？？？）
 - 【课程视频】[B站视频](https://www.bilibili.com/video/BV1BgfBYoEpQ)  
 - 【LangChain 实战】[GitHub: DeepLearning/llms](https://github.com/QunBB/DeepLearning/tree/main/llms)  
 - 【VectorDB 原理】[向量数据库原理](https://guangzhengli.com/blog/zh/vector-database/?continueFlag=0ab5f417fc4f5e7f838819b4dc745acf)  
