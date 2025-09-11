@@ -9,7 +9,7 @@
 
 ---
 
-### 【手撕】RAG 从基础到进阶
+### 【手撕】RAG 从基础到进阶（✅）
 - 【学习视频】[YouTube 播放列表](https://www.youtube.com/playlist?list=PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x)  
 - 【国内 B站】[B站视频](https://www.bilibili.com/video/BV1pZ421g7iv)  
 - 【配套代码】[rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch)  
