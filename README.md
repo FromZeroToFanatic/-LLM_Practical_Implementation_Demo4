@@ -1,6 +1,10 @@
 # 大模型应用实战
 
+---
+
 ## 学习资料
+
+---
 
 ### 【原理】LangChain 工具学习
 - 【课程视频】[B站视频](https://www.bilibili.com/video/BV1BgfBYoEpQ)  
