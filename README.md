@@ -1,15 +1,15 @@
-# 大模型应用实战（基于 LangChain 搭建 LLMs 应用）
+# 大模型应用实战
 
 ## 学习资料
 
-### 【原理】LangChain 工具学习（✅）
+### 【原理】LangChain 工具学习
 - 【课程视频】[B站视频](https://www.bilibili.com/video/BV1BgfBYoEpQ)  
 - 【LangChain 实战】[GitHub: DeepLearning/llms](https://github.com/QunBB/DeepLearning/tree/main/llms)  
 - 【VectorDB 原理】[向量数据库原理](https://guangzhengli.com/blog/zh/vector-database/?continueFlag=0ab5f417fc4f5e7f838819b4dc745acf)  
 
 ---
 
-### 【手撕】RAG 从基础到进阶（✅）
+### 【手撕】RAG 从基础到进阶
 - 【学习视频】[YouTube 播放列表](https://www.youtube.com/playlist?list=PLfaIDFEXuae2LXbO1_PKyVJiQ23ZztA0x)  
 - 【国内 B站】[B站视频](https://www.bilibili.com/video/BV1pZ421g7iv)  
 - 【配套代码】[rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch)  
@@ -32,7 +32,7 @@
 
 ---
 
-## 实战
+## 实战🧠
 
 选择任意一个熟悉的 Agent 框架（如 **LangChain**、**LangGraph**、**MetaGPT**、**Agently** 等）完成一个数据探索任务。  
 输入数据为 **一个包含 800 多行的 CSV 表格**。  
